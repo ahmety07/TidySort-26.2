@@ -1,0 +1,12 @@
+{
+	"key.category.tidysort.main": "TidySort",
+	"key.tidysort.sort": "Sırala",
+	"key.tidysort.sort_alt": "Sırala (ikinci tuş)",
+	"key.tidysort.transfer": "Aynı eşyaları aktar",
+	"key.tidysort.mode": "Sıralama türünü değiştir",
+	"tidysort.mode": "Sıralama: %s",
+	"tidysort.mode.name": "İsim",
+	"tidysort.mode.id": "Eşya kimliği",
+	"tidysort.mode.count": "Miktar",
+	"tidysort.busy_cursor": "Önce imleçteki eşyayı bırak"
+}

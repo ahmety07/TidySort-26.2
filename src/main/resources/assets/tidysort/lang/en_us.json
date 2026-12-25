@@ -1,0 +1,12 @@
+{
+	"key.category.tidysort.main": "TidySort",
+	"key.tidysort.sort": "Sort",
+	"key.tidysort.sort_alt": "Sort (alternative key)",
+	"key.tidysort.transfer": "Move matching items",
+	"key.tidysort.mode": "Change sort order",
+	"tidysort.mode": "Sort order: %s",
+	"tidysort.mode.name": "Name",
+	"tidysort.mode.id": "Item ID",
+	"tidysort.mode.count": "Amount",
+	"tidysort.busy_cursor": "Put down the item on your cursor first"
+}
