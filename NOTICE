@@ -1,0 +1,6 @@
+The button textures in src/main/resources/assets/tidysort/textures are copied,
+unmodified, from ClientSort by TerminalMC and contributors
+(https://github.com/TerminalMC/ClientSort, tag v3.103.4+26.2-fabric).
+They are licensed under the Apache License 2.0:
+src/main/resources/assets/tidysort/license/ClientSort-Apache-2.0.txt
+The rest of TidySort is under the MIT license (see LICENSE).

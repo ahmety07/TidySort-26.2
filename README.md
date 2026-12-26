@@ -2,6 +2,14 @@
 
 Yalnızca istemciye kurulan envanter sıralama modu. ClientSort'tan esinlenildi, kodu baştan yazıldı.
 
+## Butonlar
+Sandık açıkken hem sandık hem envanter satırının sağ üstünde dört buton çıkar: sırala, hepsini aktar,
+aynı eşyaları aktar, yığınları tamamla. Envanterin "hepsini aktar" butonu hotbar'a dokunmaz.
+Hotbar'ın sıralama butonu pencerenin sağındadır. Sırala'ya Shift (miktar), Ctrl (isim) veya Alt (kimlik) ile basılabilir.
+"Hepsini aktar" ve "yığınları tamamla" için tuş Kontroller menüsünden atanabilir.
+
+Buton ikonları [ClientSort](https://github.com/TerminalMC/ClientSort)'tan alınmıştır (Apache-2.0, bkz. NOTICE).
+
 ## Tuşlar (envanter veya sandık açıkken, imleç bir yuvanın üstünde)
 | Tuş | İş |
 |---|---|
